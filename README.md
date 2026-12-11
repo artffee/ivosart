@@ -31,6 +31,10 @@ node scripts/build-catalogue.js
 
 The generator also refreshes the homepage’s six static featured-work cards and verified image dimensions from the actual image files. Featured artwork links remain available before JavaScript runs. Commit the generated pages with the source changes. The published site requires no runtime build. Changing a title can change its generated slug; preserve established slugs and add redirects when deliberately renaming a public URL.
 
+## Page metadata and navigation
+
+All 58 canonical pages include unique titles and descriptions, canonical URLs, author, robots preview directives, Open Graph and Twitter cards with image alt text. Open Graph includes locale, image MIME type and intrinsic dimensions. The catalogue generator maintains these tags on generated pages; the homepage and flipbook retain their own metadata. Every public page footer links to Glagolic.
+
 ## Inquiries
 
 `assets/inquiry.js` prefills the artwork from `?work=...`, checks `/api/inquiry` for configured delivery, and maintains truthful messaging:

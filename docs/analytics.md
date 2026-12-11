@@ -4,7 +4,7 @@ IvosArt uses **Vercel Web Analytics**, enabled on the existing Hobby project on 
 
 ## What is measured
 
-- Consenting visitors' page views across all 54 canonical pages, including 49 artwork pages and the flipbook.
+- Consenting visitors' page views across all 58 canonical pages, including 52 artwork pages and the flipbook.
 - Approximate visitors, page popularity, referrer domains, countries and device types in the private Vercel dashboard.
 - Visitor identification resets after 24 hours, so these are not persistent person counts. Ad blockers and declined consent reduce coverage. Earlier visits cannot be reconstructed by enabling analytics.
 
