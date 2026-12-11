@@ -1,5 +1,14 @@
 # IvosArt direct inquiry activation
 
+## Verified state — December 11, 2026
+
+- Following the owner's explicit approval, one clearly labelled test was submitted through the live Crossing artwork page and its prefilled inquiry form. Reference: `IVOSART-CHECK-20261211-META-01`. No purchase or reply was requested.
+- Production commit: `ad9b4602348fe3ffb66328fa657026af998d72c7`; deployment: `dpl_Fs4xuN7KSRYwfVbqsXuoKTgu3dwz` (READY, production).
+- The live form reported success and retained the selected artwork. The manual email-draft and copy actions remained available.
+- Resend record `01a26592-306e-703f-9d96-da299670252f`, created at **2026-12-11 14:46:49 UTC**, reports **delivered**. Its content contains the exact test reference and `Crossing`, with the configured sender, fixed studio recipient and studio Reply-To.
+- The matching message was independently found through the connected studio Gmail account with the **INBOX** label. This confirms actual inbox placement for this test, beyond endpoint availability or provider acceptance. It is not a guarantee of future delivery.
+- No sending credentials, DNS, recipient or inquiry code were changed for this test.
+
 ## Verified state — October 30, 2026
 
 - Direct collector inquiries are operational. Both production hosts return `200 {"enabled":true}` from `/api/inquiry`.
@@ -69,7 +78,7 @@ Redeploy the latest reviewed `master` commit with the new production settings. C
 
 ## Future delivery verification procedure
 
-The owner has authorized a studio inquiry test as part of this task. Use the actual production artwork page, for example `/artworks/crossing/`, and follow **Request price & availability** into the inquiry form.
+For future checks, obtain owner authorization for a labelled test before sending. Use the actual production artwork page, for example `/artworks/crossing/`, and follow **Request price & availability** into the inquiry form.
 
 1. Use a clearly labeled test name and message, with a unique reference such as `IVOSART-INQUIRY-CHECK-<UTC timestamp>`. Use the owner-controlled studio email as the reply address. Send only to the existing fixed studio recipient.
 2. Confirm `work` is `Crossing`, submit once, and inspect the POST result. A success means provider acceptance, not inbox receipt.

@@ -51,6 +51,8 @@ Redeploy after setting them. Keys remain server-side. The recipient is fixed to 
 
 Direct delivery was restored and verified on **October 30, 2026**. Missing Namecheap authentication records were added, and Resend now verifies `ivosart.com` and every required record. Production uses a sending-only, domain-restricted key and `IvosArt <inquiries@ivosart.com>` as sender. Both production inquiry endpoints return `{"enabled":true}`. A clearly labeled test submitted through the actual Crossing artwork page was accepted, reported delivered by Resend, and explicitly confirmed in the studio inbox by the owner. The recipient and form design are unchanged; the manual email-draft fallback remains available.
 
+A fresh owner-authorized live-form test on **December 11, 2026** was reported delivered by Resend and independently found in the studio Gmail **INBOX**. The exact test reference, production commit and provider record are documented in the guide below.
+
 See [the inquiry delivery guide](docs/inquiry-delivery.md) for verified results, preserved DNS records, secure configuration and repeatable delivery checks. The October 16 `enabled:false` result is retained there as historical context. Configuration presence alone does not prove delivery; future changes should repeat the provider and inbox checks.
 
 ## Visitor analytics
