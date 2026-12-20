@@ -140,10 +140,10 @@ export class Gallery {
     const travel=D*(1-restH/size)
     return {cx,cy,travel,focal:screen*9/fov,hor:cy+size*.46/frameH,hh:size,ww:size*frameW/frameH,fly}
   }
-  room(cam,idx){
+  room(cam){
     const {w,h,ctx:c,layers,aspect,screen}=this
     const {cx,hor,focal,travel,hh,ww,cy}=cam
-    c.fillStyle='#140f0c';c.fillRect(0,0,w,h)
+    c.fillStyle='#0e1115';c.fillRect(0,0,w,h)
     const plane=(img,z)=>{
       if(!img||z-travel<.07)return
       const scale=screen*z/(z-travel)
@@ -165,8 +165,6 @@ export class Gallery {
     plane(layers[1],7.05)
     plane(layers[2],5.57)
     plane(layers[3],4.98)
-    const col=works[idx].wash
-    c.fillStyle='rgba('+col.join(',')+','+(idx===0?.025:.097)+')';c.fillRect(0,0,w,h)
     // Soft pools of indirect light in the recessed passageways.
     if(travel<3.6){
       const unit=screen*D/(D-travel)
@@ -174,13 +172,13 @@ export class Gallery {
       for(const x of [cx-off,cx+off]){
         if(x<-.36*unit||x>w+.36*unit)continue
         const light=c.createRadialGradient(x,hor,0,x,hor,.32*unit)
-        light.addColorStop(0,'rgba(250,193,128,.128)')
-        light.addColorStop(.45,'rgba(231,168,103,.043)')
-        light.addColorStop(1,'rgba(221,153,95,0)')
+        light.addColorStop(0,'rgba(218,234,255,.100)')
+        light.addColorStop(.45,'rgba(218,234,255,.032)')
+        light.addColorStop(1,'rgba(218,234,255,0)')
         c.fillStyle=light;c.fillRect(0,0,w,h)
       }
     }
-    c.fillStyle='#17120e'
+    c.fillStyle='#101216'
     c.fillRect(cx-ww*.502,cy-hh*.502,ww*1.004,hh*1.004)
   }
   canvasRect(cam,idx){
@@ -192,13 +190,12 @@ export class Gallery {
     const {cx,cy,fw,fh}=this.canvasRect(cam,idx)
     const x=cx-fw*.5,y=cy-fh*.5
     c.drawImage(this.photos[idx],...works[idx].rect,x,y,fw,fh)
-    // Light and shadow belong to the display, never to the full photograph.
+    // A soft recess around the frame. The centre of each painting retains its own colour.
     const shade=c.createLinearGradient(0,y,0,y+fh)
-    shade.addColorStop(0,'rgba(67,35,13,.13)')
-    shade.addColorStop(.012,'rgba(240,185,96,.045)')
-    shade.addColorStop(.46,'rgba(215,138,52,.024)')
-    shade.addColorStop(.99,'rgba(74,38,7,.087)')
-    shade.addColorStop(1,'rgba(48,22,6,.145)')
+    shade.addColorStop(0,'rgba(0,0,0,.135)')
+    shade.addColorStop(.025,'rgba(0,0,0,0)')
+    shade.addColorStop(.963,'rgba(0,0,0,0)')
+    shade.addColorStop(1,'rgba(0,0,0,.085)')
     c.fillStyle=shade;c.fillRect(x,y,fw,fh)
   }
   lift(idx,cam,amt){
@@ -245,7 +242,7 @@ export class Gallery {
       this.lift(j,b,p)
     }else{
       const {cx,cy,fw,fh}=this.canvasRect(cam,idx)
-      if(cx-fw/2>0||cy-fh/2>0||cx+fw/2<w||cy+fh/2<h)this.room(cam,idx)
+      if(cx-fw/2>0||cy-fh/2>0||cx+fw/2<w||cy+fh/2<h)this.room(cam)
       this.paint(c,cam,idx)
       if(z)this.lift(idx,cam,ease(.175,.414,Math.min(frac,1-frac)))
     }
@@ -266,7 +263,7 @@ export class Gallery {
       const y=hor/this.ratio+(((p.y-0.54)*3.95)+.11*Math.cos(clock+9*p.drift))*scale
       if(x<0||x>w||y<0||y>h)continue
       const r=clamp(p.s*scale*.004,.32,2.4)
-      a.fillStyle='rgba(255,221,167,'+((.21+.18*Math.sin(clock*1.5+17*p.s))*ease(.48,1.3,z)*(1-fly))+')'
+      a.fillStyle='rgba(232,241,255,'+((.21+.18*Math.sin(clock*1.5+17*p.s))*ease(.48,1.3,z)*(1-fly))+')'
       a.beginPath();a.arc(x,y,r,0,Math.PI*2);a.fill()
     }
   }
