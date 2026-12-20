@@ -6,6 +6,7 @@ The artist's portfolio at https://ivosart.com. Static HTML/CSS/JavaScript with V
 
 The homepage leads with six paintings, compact collection links, the artist's signature work and biography, buying information, and a studio inquiry. A305X and Creative Worlds remain as optional discovery sections below the inquiry. The oversized loading animation has been removed. Cream, ink, bronze, existing typography and all original image assets are retained.
 
+- `/exhibition/` presents Inside the Gesture, an interactive, scroll-controlled tour of six paintings. Visitors can play all 56 seconds, enable the optional score, inspect full photos or open the artwork and inquiry pages. The room layers and licensed local fonts are in `exhibition/`. The canvases reuse the original files in `images/`. When replacing a photograph, check its crop and focal point in `exhibition/paintings.js`.
 - `/gallery/`: 52 works; collection filters, title search, artwork-page links.
 - `/collections/art-statements/`: the 16 framed presentations, grouped into geometry, affirmations and free gestures.
 - `/artworks/<slug>/`: static, shareable artwork page with metadata, enlarged image dialog, full image link, catalogue facts, price request, related works and canonical/social tags.
@@ -33,7 +34,7 @@ The generator also refreshes the homepage’s six static featured-work cards and
 
 ## Page metadata and navigation
 
-All 58 canonical pages include unique titles and descriptions, canonical URLs, author, robots preview directives, Open Graph and Twitter cards with image alt text. Open Graph includes locale, image MIME type and intrinsic dimensions. The catalogue generator maintains these tags on generated pages; the homepage and flipbook retain their own metadata. Every public page footer links to Glagolic.
+All 59 canonical pages include unique titles and descriptions, canonical URLs, author, robots preview directives, Open Graph and Twitter cards with image alt text. Open Graph includes locale, image MIME type and intrinsic dimensions. The catalogue generator maintains these tags on generated pages; the homepage, exhibition and flipbook retain their own metadata. Every public page footer links to Glagolic.
 
 ## Inquiries
 

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#110e0c">
+  <title>Inside the Gesture · Ivaylo Peytchev · IvosArt</title>
+  <meta name="description" content="Walk through six paintings by Ivaylo Peytchev. Scroll into the brushwork, play the film or explore each framed work in the IvosArt collection.">
+  <meta name="author" content="Ivaylo Peytchev">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://ivosart.com/exhibition/">
+  <meta property="og:url" content="https://ivosart.com/exhibition/">
+  <meta property="og:site_name" content="IvosArt">
+  <meta property="og:title" content="Inside the Gesture · Ivaylo Peytchev">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:description" content="Follow the brushstrokes from Crossing to First Light in a 56-second interactive exhibition of six paintings by Ivaylo Peytchev.">
+  <meta property="og:image" content="https://ivosart.com/exhibition/inside-the-gesture.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Crossing by Ivaylo Peytchev in the arched gallery of Inside the Gesture">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Inside the Gesture · IvosArt">
+  <meta name="twitter:description" content="Step into six paintings by Ivaylo Peytchev in an interactive exhibition.">
+  <meta name="twitter:image" content="https://ivosart.com/exhibition/inside-the-gesture.jpg">
+  <meta name="twitter:image:alt" content="Crossing by Ivaylo Peytchev in the arched gallery of Inside the Gesture">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://ivosart.com/exhibition/","name":"Inside the Gesture","isPartOf":{"@id":"https://ivosart.com/#website"},"creator":{"@id":"https://ivosart.com/#artist"},"image":"https://ivosart.com/exhibition/inside-the-gesture.jpg"}</script>
+  <link rel="icon" type="image/svg+xml" href="/exhibition/mark.svg">
+  <link rel="preload" href="/exhibition/fonts/CormorantGaramond_400Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/images/work-01.jpg" as="image">
+  <link rel="preload" href="/exhibition/room/hall-arch.webp" media="(min-aspect-ratio: 11/10)" as="image">
+  <link rel="preload" href="/exhibition/room/mobi-arch.webp" media="(max-aspect-ratio: 10999/10000)" as="image">
+  <link rel="stylesheet" href="/exhibition/style.css">
+  <script src="/assets/analytics.js" defer></script>
+  <noscript><style>body{height:auto}#paintingHit,#stage footer,.tools{display:none}#stage noscript{inset:85% 0 auto;padding:10px 0}</style></noscript>
+  <script type="module" src="/exhibition/gallery.js"></script>
+</head>
+<body>
+  <main id="stage" aria-label="Inside the Gesture, an exhibition in six paintings">
+    <div id="still" aria-hidden="true"><img src="/images/work-01.jpg" width="624" height="810" alt=""></div>
+    <canvas id="gallery" aria-hidden="true"></canvas>
+    <canvas id="dust" aria-hidden="true"></canvas>
+    <div id="edge" aria-hidden="true"></div>
+    <div id="scrim" aria-hidden="true"></div>
+    <header>
+      <a class="brand" href="/" aria-label="IvosArt homepage">Ivos<em>Art</em></a>
+      <div class="tools">
+        <button id="sound" aria-pressed="false" aria-label="Sound">
+          <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          <span id="soundLabel">Sound off</span>
+        </button>
+        <button id="browse" aria-controls="paintings" aria-haspopup="dialog">
+          <svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M1 1h7v7H1zm11 0h7v7h-7zM1 12h7v7H1zm11 0h7v7h-7z"/></svg>Paintings
+        </button>
+      </div>
+    </header>
+    <button id="paintingHit" aria-label="See Crossing in full" aria-haspopup="dialog"></button>
+    <section id="intro">
+      <p class="artist">Ivaylo Peytchev</p>
+      <h1>Inside <em>the Gesture</em></h1>
+    </section>
+    <section id="caption" inert>
+      <p class="year"></p>
+      <h2></h2>
+      <p class="line"></p>
+      <button id="detail" class="under" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+        View painting
+      </button>
+    </section>
+    <section id="endcard" inert>
+      <h2>Ivaylo <em>Peytchev</em></h2>
+      <a class="under" href="/gallery/">Explore the full collection</a>
+    </section>
+    <p id="announcement" class="sr" aria-live="polite"></p>
+    <footer>
+      <button id="play" aria-label="Play film">
+        <span class="disc">
+          <svg viewBox="0 0 18 18" class="play-icon" width="15" height="15" aria-hidden="true"><path fill="currentColor" stroke="none" d="M5 2l11 7-11 7Z"/></svg>
+          <svg viewBox="0 0 18 18" class="pause-icon" width="15" height="15" aria-hidden="true"><path stroke-width="2.5" d="M6 3v12m6-12v12"/></svg>
+        </span>
+        <span id="playLabel">Play film</span>
+      </button>
+      <button id="enter" aria-label="Enter the gallery">
+        <span class="mouse" aria-hidden="true"></span>
+        <span class="wheelHint">Scroll to enter</span><span class="touchHint">Swipe up to enter</span>
+      </button>
+      <nav id="timeline" aria-label="Jump to a painting" inert></nav>
+      <button id="full" aria-label="Full screen" title="Full screen">
+        <svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true">
+          <path class="expand" d="M2.5 9V2.5H9m6 0h6.5V9m0 6v6.5H15m-6 0H2.5V15"/>
+          <path class="shrink" d="M9 2.5V9H2.5m19 0H15V2.5m0 19V15h6.5m-19 0H9v6.5"/>
+        </svg>
+      </button>
+    </footer>
+    <noscript><a href="/gallery/">View the paintings on IvosArt</a></noscript>
+  </main>
+  <dialog id="paintings" aria-labelledby="indexTitle">
+    <div class="sheet-heading">
+      <h2 id="indexTitle">Paintings</h2>
+      <button class="close" aria-label="Close paintings"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M3 21 21 3"/></svg></button>
+    </div>
+    <div id="indexGrid"></div>
+    <div class="sheet-foot"><button class="under" id="restart">Back to the entrance</button><a class="under" href="/gallery/">Full collection</a></div>
+    <div class="site-options">
+      <a href="/privacy/">Privacy</a><a href="https://glagolic.com/">Glagolic</a>
+      <div id="analytics-controls"></div>
+    </div>
+  </dialog>
+  <dialog id="artwork" aria-labelledby="workTitle">
+    <button class="close" aria-label="Close painting"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M3 21 21 3"/></svg></button>
+    <div class="art-layout">
+      <button id="magnify" aria-label="Enlarge photograph" aria-pressed="false"><img id="photo" src="/images/work-01.jpg" width="624" height="810" alt=""></button>
+      <div class="facts">
+        <p class="artist">Ivaylo Peytchev</p>
+        <h2 id="workTitle"></h2>
+        <p id="medium"></p>
+        <p id="size"></p>
+        <div class="action-row"><a id="inquire" class="under" target="_blank" rel="noopener">Ask about this painting</a>
+        <a id="workLink" class="under" target="_blank" rel="noopener">Artwork page</a></div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

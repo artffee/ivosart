@@ -7,8 +7,8 @@ const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
 const routes=[...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
 function read(url){return fs.readFileSync(path.join(root,new URL(url).pathname,'index.html'),'utf8');}
 function jsonld(html){return [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].flatMap(m=>JSON.parse(m[1]));}
-test('all 58 canonical pages have indexable metadata, social images and exactly one analytics loader',()=>{
- assert.equal(routes.length,58);assert.equal(new Set(routes).size,58);
+test('all 59 canonical pages have indexable metadata, social images and exactly one analytics loader',()=>{
+ assert.equal(routes.length,59);assert.equal(new Set(routes).size,59);
  for(const url of routes){const html=read(url);
   assert.ok(html.includes(`rel="canonical" href="${url}"`),url);
   assert.ok(html.includes(`property="og:url" content="${url}"`),url);

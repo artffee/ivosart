@@ -63,9 +63,11 @@
   privacy.href = '/privacy/'; privacy.textContent = 'Privacy details';
   privacy.style.cssText = 'display:inline-block;margin:4px;padding:10px 0;color:inherit;text-decoration:underline';
   panel.appendChild(privacy);
-  const preferences = button('Analytics preferences', function () { panel.hidden = false; }, document.body);
+  // Full-screen pages can place both controls inside their menu.
+  const mount = document.getElementById?.('analytics-controls') || document.body;
+  const preferences = button('Analytics preferences', function () { panel.hidden = false; }, mount);
   preferences.style.cssText += ';display:block;margin:16px auto';
-  document.body.appendChild(panel);
+  mount.appendChild(panel);
   panel.hidden = choice === 'accepted' || choice === 'rejected';
   if (choice === 'accepted') enable();
 }());
