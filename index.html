@@ -545,6 +545,20 @@
 <script src="/assets/analytics.js" defer></script>
 <script type="application/ld+json" id="discovery-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Is every work an original?", "acceptedAnswer": {"@type": "Answer", "text": "The original-work collection includes paintings and works on paper. Framed statements and collage studies are presented separately; their available formats, edition details, and production options are confirmed on inquiry."}}, {"@type": "Question", "name": "Can I commission something for my space?", "acceptedAnswer": {"@type": "Answer", "text": "Send your preferred colours, approximate size, location, and any timing requirements. Ivo will discuss the idea and confirm whether he can take it on."}}, {"@type": "Question", "name": "Is the frame included? Can you ship to me?", "acceptedAnswer": {"@type": "Answer", "text": "Frames pictured are part of the presentation. Ask the studio to confirm what is included, the final dimensions, and delivery options and costs for your location."}}, {"@type": "Question", "name": "Can I see the painting before deciding?", "acceptedAnswer": {"@type": "Answer", "text": "Ask for more photographs, close-up details, or a private viewing by appointment. Availability will be confirmed by the studio."}}], "@id": "https://ivosart.com/#questions"}</script>
 <link rel="stylesheet" href="/assets/after-hours.css" />
+
+<!-- NEMO: search, social and privacy-aware visitor analytics -->
+<script>
+/* Anonymous page analytics; honour browser privacy preferences. */
+(function () {
+  if (navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  window.va('beforeSend', function(event) {
+    try { var u = new URL(event.url); return Object.assign({}, event, {url: u.origin + u.pathname}); }
+    catch (_) { return null; }
+  });
+  var s = document.createElement('script'); s.defer = true; s.src = '/_vercel/insights/script.js'; document.head.appendChild(s);
+})();
+</script>
 </head>
 <body>
 <a class="skip-link" href="#works">Skip to the paintings</a>
